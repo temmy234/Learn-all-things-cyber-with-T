@@ -1,0 +1,128 @@
+---
+title: "Phases of Incident Response - Part 1"
+date: 2025-05-31
+video_id: a3GLd3erF5g
+url: https://www.youtube.com/watch?v=a3GLd3erF5g
+tags: []
+---
+
+# Phases of Incident Response - Part 1
+
+[Watch on YouTube](https://www.youtube.com/watch?v=a3GLd3erF5g)
+
+## Description
+
+🚨 What do organizations do when a cyberattack hits? It all comes down to one thing: a solid Incident Response Plan.
+
+In this video, we walk you through the 6 essential phases of Incident Response and put a special spotlight on the Preparation stage — the most critical phase that determines how well you'll handle a real-world cyber threat.
+
+🔐 What You’ll Learn:
+✅ Why incident response is a must-have in every cybersecurity strategy
+✅ The 6 phases: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned
+✅ Deep dive into the Preparation phase — what tools, policies, and training you need before a breach happens
+
+-----------------------------------------------------------------------------------------------------------------------
+
+📌 Phases Covered:
+
+Preparation – Building your cyber defenses, playbooks, and response team (💡 Most important phase!)
+
+Identification – Detecting and confirming a security incident
+
+Containment – Stopping the spread and minimizing damage
+
+Eradication – Removing the threat from systems
+
+Recovery – Restoring operations and verifying system integrity
+
+Lessons Learned – Analyzing the incident and improving your defenses
+
+------------------------------------------------------------------------------------------------------------------------
+
+🎯 Ideal for:
+
+SOC analysts & IT professionals
+
+Cybersecurity students
+
+Anyone building or improving a cyber defense strategy
+
+-------------------------------------------------------------------------------------------------------------------------
+
+✅ Like, comment, and subscribe for more cybersecurity training and threat response tips!
+
+#IncidentResponse #CyberSecurity #IRPreparation #BlueTeam #Infosec #PreparationPhase #CyberAttackResponse #SOC
+
+## Transcript
+
+Hi everyone, welcome to another episode on learn all in cyber with T. As we have wrapped up the topic on cryptography, I'll be moving into a topic called incident response. You know, I'll be looking into what incidents actually means as opposed to event in cyber security. We'll be looking into what is incident response stages. What is even incident itself?
+
+And then incident response, how does it look like in cyber security and then what are the stages that we go through when we are responding to an incident. I'll be picking just two out of the stages for this week and then for next week or couple of weeks we'll dive into the remaining part of it. So stay tuned. [Music] So as I mentioned that I will be looking into what is the difference between security event and security incident. So basically security event is just an observable you know occurrence in a system or in a network.
+
+It is harmless. An example could be a user login. It could be a firewall object. But for security incidents is actually when you detect like a security breach or like a security threat. It is harmful actually.
+
+So it could be something like malware detected and all of those. Now why incident response? Incident response is a structured process by which we detect, respond, you know, recover and learn some lesson from an incident from a security incident. This is the structural process that we put in place that helps us to detect, to monitor and to recover from some of these security incidents. So basically there are different stages of incident response and I'll be briefly talking about these stages and after talking about these stages we'll dive deeper into two part of these stages just to help you understand properly.
+
+So we have about six stages of incident response. We have preparation, we have identification, we have containment, eradication, we have recovery and lesson learned or post incident lessons or something like that. Some people call it post incident, you know, lesson learned or they just call it lesson learned. So I'll be going in in into you know brief details about each of these stages and afterwards we'll be diving into two part of the stages which is preparation and identification. Now for preparation what happens with preparation?
+
+Preparation is when you're getting ready that an incident might occur. In this stage the incident has not occurred yet. You're just getting ready that an incident might happen. And this is the stage where you set up the tools. You set up the processes.
+
+You train the team, the team that is supposed to response to the incident. You train them. It is in this stage that you create something called incident response plan and playbooks. So in this plan, you get to define the roles and responsibility. In the playbook, you get to define you know what happens when.
+
+If it is a yes, then it goes to this team. If it is a no, then you close the ticket. You know that kind of thing. That's what we call playbook. Now this in this preparation stage is when you get to define all of those and also it is in this stage that you train your staff on fishing simulated fishing not the real fish but simulated fishing that could occur in the organization.
+
+It is in this stage that you also teach your you know employees about password hygiene. What does it mean to have a strong password? You know how that you shouldn't use your first name one, two, three or use your organization name one, two, three to create a password. And it's also in this stage that you get to set up your login and monitoring tools like your SIM tools where you get to install your antivirus, you know, to monitor and be sure that everything is in sync. It is in the preparation stage.
+
+Now, in the stage of identification, what does identification mean? Identification just mean that you detect and then you confirm that it's really a security incident. Now sometimes you detect and eventually find out it's a false positive then you close the ticket again. But in the case where you detect and confirm that it's actually a security incident, this is where identification comes in where you're monitoring the system and the network. You're analyzing the logs and you are deciding if it's really an incident.
+
+And in this case, maybe the same to actually detect that there's an attempt to login into your server from a foreign country, a country where none of your employees reside. you know they will analyze the log try to look into it and identify whether it is actually a security incident. If it's not a security incident it could mean that maybe one of your employee actually travel to a new location and decide to log into your system from that new location that none of your employee actually reside and then ticket will close. But where it is determined that nobody is in that location then they will start to analyze the log. What is the person trying to do?
+
+Is the person already in the system? Can we declare and you know press the button that we actually have a serious security incident? Now for the part of containment, containment is stopping the attack from spreading. So let's say for example, you've already seen that there's an attacker in the system. Maybe they've attacked maybe one end point or two end points.
+
+You know, I imagine that I've explained at the beginning of the channel what endpoints mean. It could be your phone, your mobile device, could be your tab, it could be your laptop and all of those examples. So let's say it has actually gotten into one of the end points say the laptop of that particular employee for example if it's really a security incident then containment is stopping it from spreading spreading it to other employee you know containment is isolating it you know disabling the account blocking malicious IP if it has to do with IP you know blocking the IP to be sure that it's not going to spread around to other endpoints or other system in the organization eradication is removing the root cause. An example of eradication could mean that you are patching a vulnerability. Maybe there is a vulnerability associated with a server or with a system in your organization and an attacker is able to penetrate into those system because of the vulnerability.
+
+Now, eradication would mean that you're patching that vulnerability. You know, you are deleting the malicious file. Let's say there is a file that is being dumped in your system. You're deleting it. This is a stage of eradication.
+
+Now, recovery. Recovery means that you're bringing the system back safely online. You're bringing up the system back safely. If for example, it's a user credential that has been you know got that actually got into the hand of an attacker and an attacker is using that credential to get into the system or move around the system. Now bringing it back safely.
+
+Let's say you have isolated it, you know, by the time you were trying to contain it and you're eradicating the root cause. Now recovery will bring will mean that bringing that user account back online back active but safely and it's also in recovery that you get to monitor so that there's no reinfection you know you reconnect the endpoint or the system to the network you monitor for sign of reinfection it happens in recovery and the system will be ready for normal operation and then for lesson learned like I previously mentioned lesson learned is reviewing what has happened so that you can improve improve for next time. You know, you hold meetings among the teams that have responded to these incidents. You know, ways to improve. You even update your incident response plan or playbook.
+
+You can update it from lesson learned. Now, if I would explain this in simple terms, preparation will mean that you're locking your doors, you're installing cameras, you're teaching your family how to be safe online. Identification could mean that you hear that you know the alarm went off in the house or you see a broken window. Now containment will be locking all other doors that does not have this broken window and calling the police. Now eradication would mean that you remove the burglar, you fix the broken window.
+
+Recovery would mean that you clean up the house and you leave in your house as if the incident never occurred. You live peacefully back in your house. And lesson learned will mean that you could install better logs and upgrade your alarm system. I hope this explains it. So we will be diving deeper into preparation and identification for this [Music] week.
+
+So because of time constraint we will not be looking um into the identification stage. So we will just be talking about the preparation stage of incident response like I mentioned. Now you know initially I told you that the preparation is the stage where the incident had not happened. So this is the part where you get the people ready, the processes, the technology in place to be able to respond quickly and effectively if an incident happens. So this is like building emergency response in case a fire breaks out.
+
+You know sometimes fire doesn't break out but you are sure that when they hear the alarm at the fire station, they know that the fire is happening somewhere. they are ready, they are prepared, the team is geared up in order to move into action. Now I'll be explaining key components when it comes to preparation stage. Now the first thing I'll talk about is the incident response plan. I initially mention it.
+
+So this is like a formal document that is being prepared. In this document they would analyze what an incident is and in the beginning you know I specifically mentioned that there is a security event, there is a security incident. An event is just an occurrence, harmless occurrence. An event, an incident is when there is a security breach or a threat. So now in this document called incident response plan, there is something called you know what incident is.
+
+What actually translate to incident for you know that company or that organization or that bank or whatever it is. It is defined who is responsible is also defined in this kind of document. Remember we're talking about incident response plan. The document itself it's a document who is responsible at different stages who does what ID at the identification stage who is working on it you know which team are coming together to you know identify or detect the you know the incident or whatever has occurred the roles and responsibility are stated and also what step to take during this security incident. What are the step you need to take?
+
+What are the contacts? You know, also the legal step because when there is a security incident, you also need to work together with your legal team, you need to work together sometimes with your media in order to with your PR rather I think in order to know what to tell the media about the incident because when an incident happen you can't just go about you know when you asked by somebody on the road even a colleague sometime they try to confine the information as much as possible. You can't just say oh we have a security incident somewhere. You need to make sure the communication is through you know the right channel or the communication to the public about the security incident because sometimes when a security incident happen they want you to communicate to the public. They want you communicate to the vendors or your clients to be able to tell them.
+
+So in this case you have to state what step to take when to involve the PR team or whatever it is. So say for example in a bank document there is a 10 step that needs to happen if they have a ransomware situation like who calls legal who handles backup. How are customers in informed? Say for example a bank actually have ransomware issue or maybe you know an attack that exfiltrates some of the customer data. How do you communicate it with the customer?
+
+All of these details stay in the incident response plan. Now after the incident response plan like I said the roles and responsibilities are defined you know who leads the incident response team who would communicate with the stakeholder. Now in an organization you have people who are in the sea level you know with the media you know public who communicates with them who communicate with the stakeholder who collects the evidence. There are different roles when it comes to incident response. We have the incident responders you know the sock team.
+
+We have the forensic analyst sometimes you know analyzing the evidence. We have the network admin who is looking into what is happening in the network. We have the incident commander who is commanding the other team. We have the legal team. We have the public relations team that work together and this is the roles and responsibility that are being defined in the preparation stage.
+
+Don't forget we are still in the preparation stage. Now there's also a communication plan in this preparation stage. We have communication plan where we notify the management. Sometimes we have to notify the regulators. Let's say for example you have a bridge that is related to GDPR.
+
+You have to inform the regulators around GDPR to let them know that you know customer data or employee data has been excited. Sometimes you need to inform the customer. So you have to plan the communication around this which also happen in the preparation stage. So there's always a communication template. The one that goes outside or the one that stays inside, it has to be in place in the preparation stage.
+
+Also training and awareness happens in preparation stage like I mentioned previously. So this is the stage where you teach employees how to report fishing, how to report malicious activity, how to report even insider threats when they see it. Not to think that oh this person is my colleague, maybe they don't mean any harm. You should report. There should be a place in the organization where you can report if you see something malicious or if you see something suspicious or if you see somebody copying company's data and they are behaving strangely.
+
+You should also train employee to understand that you know cyber security matter and this is the stage it is in the preparation stage that you actually teach them all of this. You call you do like simulated fishing sometimes by monthly sometimes once in 3 month per quarter in the organization just to test that the employees are actually ready you know in case an incident occur and it is also in this case in this stage that you conduct the tabletop exercise. So training your employee in the preparation stage entails all of that. Also it is in this preparation stage that you also set up you know tools like EDR edr is endpoint detection and response that is being you know put on every endpoint in order to detect if there is any malicious activity. SEM tool is security security incident and event management.
+
+So SEM tool is like a tool that takes data from maybe the firewalls and other places CDR pull them together in a central place where you can see the information together. Maybe you can set an alert to alert you if there is something that is out of the baseline that you have defined. You know it is also at this point that you set up a firewall. You have a centralized login. You know you set up the tool that will detect if an incident is happening.
+
+An example of a SM tool would be Splunk. For those who are familiar with Splunk, endpoint detection will be you know sentel one. Sometimes you have also backup solution in this situation. Now there's also a part in the preparation that has to do with policies and procedure. Now there's always rule for what happens with password security what happens with patch management remote access data classification and handling.
+
+It also have to happen in preparation not after the incident occurs. Don't forget preparation stage is before the incident. So there's also a part of of third party readiness. Now you need to also review in this preparation stage what the vendor's contract entails. Do they even have incident response procedure too in their own company just in case let's say you have your a third party is handling your data somehow.
+
+So if an incident happen and you know somebody exfiltrates your own company data from their own system, do they have incident response procedure? You need to review this in their contract to be sure that they also ready in case of an incident. Now your legal and compliance also have to be prepared in the case of security incident. They need to know the legal obligations. What does GDPR say about?
+
+You know employees data, customer data, vendor data, if there's a bridge, what are the notification steps? How do we notify the regulators? How do we tell them? For some law, for something like GDPR, you need to notify the regulators within 72 hours. And for the new one that we have, this NIS 2, you actually need to notify them within 24 hours of detection of security incident.
+
+All of these goes into the preparation part of security incident. So basically the preparation is a lot and that's why I took my time to explain each of them so that you can know what entails. Sometimes the question might come that they'll mention something and say okay at what stage of incident response do do we have you know the tabletop exercises you know that it's the preparation stage or at what stage of you know the incident response do we set up things like symptoms tools like antivirus like EDR tools it's also the preparation state before the incident occur I hope this has been helpful thank you see you next [Music]
