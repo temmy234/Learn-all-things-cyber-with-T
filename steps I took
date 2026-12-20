@@ -1,0 +1,21 @@
+Installed the tools: Python, Git, and yt-dlp (pip install -U yt-dlp).
+Created the project folder my-channel-repo with raw and videos subfolders.
+Downloaded metadata and captions for every video with one yt-dlp command (--skip-download --write-info-json --write-auto-subs) into raw/.
+Converted to Markdown by running build.py. It created one .md file per video (description, chapters, transcript) plus a README.md index.
+Created .gitignore so the bulky raw/ folder stays out of the repo.
+Created the GitHub repo (learn-all-things-cyber-with-T) and pushed with git init, git add ., git commit, git branch -M main, git remote add origin ..., git push -u origin main.
+Turned on GitHub Pages under Settings → Pages → Deploy from a branch → main → / (root).
+Added a theme with _config.yml (theme: jekyll-theme-cayman).
+Fixed formatting: escaped | in titles so Markdown didn't turn them into broken tables.
+Improved the structure with a new build.py that groups videos by series, adds tables, thumbnails, and Previous/Next links.
+Applied dark mode with assets/css/style.scss overriding Cayman's colors.
+To add new videos later
+yt-dlp --skip-download --write-info-json --write-auto-subs --write-subs --sub-langs "en.*" --sub-format vtt -o "raw/%(id)s" "https://www.youtube.com/@LearnallthingsCyberwithT/videos"
+python build.py
+git add .
+git commit -m "Add new videos"
+git push
+
+If a push is rejected, run git pull --rebase origin main first.
+
+Also, if you haven't yet, revoke the GitHub token you pasted earlier (Settings → Developer settings → Personal access tokens), since it was exposed.
