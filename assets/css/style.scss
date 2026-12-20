@@ -1,0 +1,86 @@
+mkdir assets\css
+notepad assets\css\style.scss
+
+@import "{{ site.theme }}";
+
+/* ---- Dark mode overrides for Cayman ---- */
+body {
+  background: #0d1117;
+  color: #c9d1d9;
+}
+
+.page-header {
+  background-color: #0b3d2e;
+  background-image: linear-gradient(120deg, #0f2f4f, #0b6b3a);
+}
+
+.main-content {
+  color: #c9d1d9;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 {
+  color: #3fb950;
+}
+
+.main-content a {
+  color: #58a6ff;
+}
+.main-content a:hover {
+  color: #79c0ff;
+}
+
+.main-content strong {
+  color: #e6edf3;
+}
+
+/* Tables */
+.main-content table {
+  border-color: #30363d;
+}
+.main-content table th {
+  background: #161b22;
+  color: #e6edf3;
+  border-color: #30363d;
+}
+.main-content table td {
+  border-color: #30363d;
+}
+.main-content table tr:nth-child(even) td {
+  background: #11161d;
+}
+
+/* Code */
+.main-content code {
+  background: #161b22;
+  color: #e6edf3;
+  border-radius: 4px;
+}
+.main-content pre {
+  background: #161b22;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+}
+.main-content pre code {
+  background: transparent;
+}
+
+/* Quotes, lines, footer */
+.main-content blockquote {
+  color: #8b949e;
+  border-left-color: #30363d;
+}
+.main-content hr {
+  background-color: #30363d;
+}
+.site-footer {
+  border-top-color: #30363d;
+}
+.site-footer-owner,
+.site-footer-credits {
+  color: #8b949e;
+}
