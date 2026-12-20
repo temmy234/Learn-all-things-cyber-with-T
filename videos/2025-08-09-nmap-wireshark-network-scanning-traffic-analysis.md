@@ -3,29 +3,36 @@ title: "Nmap & Wireshark | Network Scanning & Traffic Analysis"
 date: 2025-08-09
 video_id: ICNMRP0GyYo
 url: https://www.youtube.com/watch?v=ICNMRP0GyYo
+series: "Hands-on Tools"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Nmap & Wireshark | Network Scanning & Traffic Analysis
+
+**Series:** Hands-on Tools &nbsp; **Published:** 2025-08-09
+
+[![Video thumbnail](https://img.youtube.com/vi/ICNMRP0GyYo/hqdefault.jpg)](https://www.youtube.com/watch?v=ICNMRP0GyYo)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=ICNMRP0GyYo)
 
 ## Description
 
-In this practical session, we explore two essential tools for network security — Nmap for active scanning and Wireshark for deep packet analysis. Whether you're preparing for cybersecurity certifications, learning ethical hacking, or building your network troubleshooting skills, this hands-on walkthrough will guide you step-by-step.
-
-✅ What You’ll Learn:
-
-How to use Nmap for host discovery, port scanning, and service detection
-Interpreting scan results and identifying potential security weaknesses
-Capturing network traffic with Wireshark
-Analyzing packets to detect suspicious activity and troubleshoot issues
-Real-world use cases for both tools in penetration testing and network defense
-
-💻 Perfect for beginners and intermediate security enthusiasts looking to gain confidence in essential network analysis skills.
-
-🔔 Subscribe for more hands-on cybersecurity tutorials and tool demonstrations!
-
+In this practical session, we explore two essential tools for network security — Nmap for active scanning and Wireshark for deep packet analysis. Whether you're preparing for cybersecurity certifications, learning ethical hacking, or building your network troubleshooting skills, this hands-on walkthrough will guide you step-by-step.  
+  
+✅ What You’ll Learn:  
+  
+How to use Nmap for host discovery, port scanning, and service detection  
+Interpreting scan results and identifying potential security weaknesses  
+Capturing network traffic with Wireshark  
+Analyzing packets to detect suspicious activity and troubleshoot issues  
+Real-world use cases for both tools in penetration testing and network defense  
+  
+💻 Perfect for beginners and intermediate security enthusiasts looking to gain confidence in essential network analysis skills.  
+  
+🔔 Subscribe for more hands-on cybersecurity tutorials and tool demonstrations!  
+  
 #Nmap #Wireshark #EthicalHacking #CyberSecurity #NetworkAnalysis #PenetrationTesting #NetworkSecurity #TryHackMe #PacketAnalysis #NetworkScanning
 
 ## Transcript
@@ -85,3 +92,10 @@ Um and see what is in this HTML um text, right? Let's follow TCP. Okay. HTTP. Ok
 Okay. Mode of call list name. Okay. These are various scans we carried out right on our particular target right okay vulnerability scanner okay book this is just um test PHP interface right it is their interface that's the HTML dot um HTML text right that we saw over here then Yes. So these were packets captured while we were carrying out the scan.
 
 And you can see that once it sends an acknowledgement, it sends a fak sync and um sin um fak which means that it fak is like you didn't get like I told you fak is like it didn't get the packet or get anything right because it is actually filtered right CCP normally has um a particular handshake right it's called the three-way handshake It starts with a scene then it goes to a sin um act then before the um acknowledgement. So um we come to the end of this video. See you on the next one. [Music]
+
+---
+
+## More in Hands-on Tools
+
+- Previous: [🔍 How to Install Kali Linux & Use Sherlock for CTF Challenges \| Step-by-Step Guide 💻](2025-07-12-how-to-install-kali-linux-use-sherlock-for-ctf-challenges-st.md)
+- Next: [🔐 Metasploit Hands-On Tutorial \| Practical Exploits](2025-08-16-metasploit-hands-on-tutorial-practical-exploits.md)

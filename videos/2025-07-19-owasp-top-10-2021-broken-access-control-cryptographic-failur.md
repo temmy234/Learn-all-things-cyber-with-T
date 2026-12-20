@@ -3,25 +3,32 @@ title: "🔐 OWASP Top 10 2021: Broken Access Control & Cryptographic Failures E
 date: 2025-07-19
 video_id: oqeKmWrxYxg
 url: https://www.youtube.com/watch?v=oqeKmWrxYxg
+series: "OWASP Top 10"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 🔐 OWASP Top 10 2021: Broken Access Control & Cryptographic Failures Explained! 🔐
+
+**Series:** OWASP Top 10 &nbsp; **Published:** 2025-07-19
+
+[![Video thumbnail](https://img.youtube.com/vi/oqeKmWrxYxg/hqdefault.jpg)](https://www.youtube.com/watch?v=oqeKmWrxYxg)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=oqeKmWrxYxg)
 
 ## Description
 
-In this video, we break down two of the most critical security risks from the OWASP Top 10 2021 list — Broken Access Control and Cryptographic Failures. These vulnerabilities are responsible for a large portion of modern web application breaches and can expose sensitive data or allow attackers to bypass critical system protections.
-
-✅ What you'll learn:
-Real-world examples of Broken Access Control exploits
-How poor cryptography leads to serious security gaps
-
-Whether you're a student, developer, or security enthusiast, this video will help you understand why these issues are so dangerous — and how to defend against them!
-
-📌 Don't forget to like, share, and subscribe for more cybersecurity content and OWASP breakdowns!
-
+In this video, we break down two of the most critical security risks from the OWASP Top 10 2021 list — Broken Access Control and Cryptographic Failures. These vulnerabilities are responsible for a large portion of modern web application breaches and can expose sensitive data or allow attackers to bypass critical system protections.  
+  
+✅ What you'll learn:  
+Real-world examples of Broken Access Control exploits  
+How poor cryptography leads to serious security gaps  
+  
+Whether you're a student, developer, or security enthusiast, this video will help you understand why these issues are so dangerous — and how to defend against them!  
+  
+📌 Don't forget to like, share, and subscribe for more cybersecurity content and OWASP breakdowns!  
+  
 #OWASPTop10 #BrokenAccessControl #CryptographicFailure #CyberSecurity #WebSecurity #Infosec #ApplicationSecurity #OWASP2021 #SecurityAwareness #tryhackme
 
 ## Transcript
@@ -133,3 +140,9 @@ Admin login. Now we have our flag and this is our flag. So um now we can click o
 Injection. I would stop at this point and this is because I'm looking at the time and I've already used 28 minutes to explain just one to eight task. I don't want the video to be too long. I would stop and then we continue for the next episode. So see you next time.
 
 Bye. [Music]
+
+---
+
+## More in OWASP Top 10
+
+- Next: [🎯 OWASP Top 10 Explained with TryHackMe Labs🔐](2025-07-26-owasp-top-10-explained-with-tryhackme-labs.md)

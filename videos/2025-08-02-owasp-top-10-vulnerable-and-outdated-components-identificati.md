@@ -3,27 +3,34 @@ title: "🔐 OWASP Top 10: Vulnerable and Outdated Components | Identification a
 date: 2025-08-02
 video_id: 5DdlOKoWfFU
 url: https://www.youtube.com/watch?v=5DdlOKoWfFU
+series: "OWASP Top 10"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 🔐 OWASP Top 10: Vulnerable and Outdated Components | Identification and Authentication Failures
+
+**Series:** OWASP Top 10 &nbsp; **Published:** 2025-08-02
+
+[![Video thumbnail](https://img.youtube.com/vi/5DdlOKoWfFU/hqdefault.jpg)](https://www.youtube.com/watch?v=5DdlOKoWfFU)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=5DdlOKoWfFU)
 
 ## Description
 
-In this video, we dive deep into two critical categories of the OWASP Top 10 – Vulnerable and Outdated Components and Identification and Authentication Failures. Using hands-on TryHackMe labs, we demonstrate how attackers exploit these weaknesses and show practical steps you can take to secure your applications.
-
-✅ What You’ll Learn:
-What are Vulnerable and Outdated Components?
-How attackers exploit outdated libraries, frameworks, and dependencies
-Real-world examples of identification and authentication failures
-Hands-on vulnerability discovery using TryHackMe
-
-💻 Whether you're a beginner in application security or a seasoned professional, this walkthrough will help you understand, detect, and defend against these common vulnerabilities.
-
-🔔 Subscribe for more tutorials on OWASP Top 10 and secure coding practices!
-
+In this video, we dive deep into two critical categories of the OWASP Top 10 – Vulnerable and Outdated Components and Identification and Authentication Failures. Using hands-on TryHackMe labs, we demonstrate how attackers exploit these weaknesses and show practical steps you can take to secure your applications.  
+  
+✅ What You’ll Learn:  
+What are Vulnerable and Outdated Components?  
+How attackers exploit outdated libraries, frameworks, and dependencies  
+Real-world examples of identification and authentication failures  
+Hands-on vulnerability discovery using TryHackMe  
+  
+💻 Whether you're a beginner in application security or a seasoned professional, this walkthrough will help you understand, detect, and defend against these common vulnerabilities.  
+  
+🔔 Subscribe for more tutorials on OWASP Top 10 and secure coding practices!  
+  
 #OWASP #ApplicationSecurity #TryHackMe #Vulnerabilities #EthicalHacking
 
 ## Transcript
@@ -107,3 +114,10 @@ So when there is a failure means that it is actually modified. That's that's wha
 So um repudiation you know one of the core fundamentals of cyber security is non-repudiation. So it means that we make sure that the system operates in a way that nobody can actually deny that they've performed an action. So when there is repudiation when we are checking for repudiation in threats modeling we are trying to see if a user can perform an action and there's no trail for it. So when there is a security login and monitoring failure it means that an attacker can actually get into your system perform different action without leaving a trail and they do it a lot get into your system you know don't leave a trail and they start to do C toC like you know command and control in your system without leaving a tree you know that kind of thing. So that's when logging and monitoring failure you know actually happens.
 
 So there's no the monitoring is not properly logging all of the action they are performing you know the uh logging details maybe to the same tool is not properly you know getting all the information. So server side request forgery also is when an attacker is imputing a script that gets a resource from the server something around that. So I hope that this lesson has been very useful to somebody and then see you next time. [Music]
+
+---
+
+## More in OWASP Top 10
+
+- Previous: [🎯 OWASP Top 10 Explained with TryHackMe Labs🔐](2025-07-26-owasp-top-10-explained-with-tryhackme-labs.md)
+- Next: [🔐Video Recap: OWASP Top 10, Nmap & Metasploit 🚀](2025-08-24-video-recap-owasp-top-10-nmap-metasploit.md)

@@ -3,45 +3,52 @@ title: "🔍 How to Install Kali Linux & Use Sherlock for CTF Challenges | Step-
 date: 2025-07-12
 video_id: WOGUd_YEjHE
 url: https://www.youtube.com/watch?v=WOGUd_YEjHE
+series: "Hands-on Tools"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 🔍 How to Install Kali Linux & Use Sherlock for CTF Challenges | Step-by-Step Guide 💻
+
+**Series:** Hands-on Tools &nbsp; **Published:** 2025-07-12
+
+[![Video thumbnail](https://img.youtube.com/vi/WOGUd_YEjHE/hqdefault.jpg)](https://www.youtube.com/watch?v=WOGUd_YEjHE)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=WOGUd_YEjHE)
 
 ## Description
 
-In this video, you'll learn how to install Kali Linux from scratch and use the powerful Sherlock tool to track usernames across multiple platforms — a vital OSINT skill for CTF (Capture The Flag) challenges and ethical hacking!
-
-🎯 What You'll Learn:
-
-How to install Kali Linux (VirtualBox/VMware or bare metal)
-
-How to set up Sherlock on Kali
-
-How to use Sherlock to gather OSINT on usernames
-
-Solving a basic CTF challenge using Sherlock
-
-🔧 Tools Used:
-Kali Linux 2024.X (latest)
-Sherlock (GitHub-based OSINT tool)
-Terminal & Linux basics
-
-git clone https://github.com/sherlock-project/sherlock.git
-cd sherlock
-python3 sherlock (username)
-
-🔥 Whether you're a beginner in cybersecurity, a CTF enthusiast, or preparing for OSCP/CEH, this video will give you hands-on experience with real-world recon and OSINT techniques.
-
-📌 Don’t forget to:
-👍 Like the video
-📥 Subscribe for more cybersecurity walkthroughs
-🛎️ Turn on notifications for new hacking tutorials
-
-👇 Drop your questions or CTF write-up requests in the comments below!
-
+In this video, you'll learn how to install Kali Linux from scratch and use the powerful Sherlock tool to track usernames across multiple platforms — a vital OSINT skill for CTF (Capture The Flag) challenges and ethical hacking!  
+  
+🎯 What You'll Learn:  
+  
+How to install Kali Linux (VirtualBox/VMware or bare metal)  
+  
+How to set up Sherlock on Kali  
+  
+How to use Sherlock to gather OSINT on usernames  
+  
+Solving a basic CTF challenge using Sherlock  
+  
+🔧 Tools Used:  
+Kali Linux 2024.X (latest)  
+Sherlock (GitHub-based OSINT tool)  
+Terminal & Linux basics  
+  
+git clone https://github.com/sherlock-project/sherlock.git  
+cd sherlock  
+python3 sherlock (username)  
+  
+🔥 Whether you're a beginner in cybersecurity, a CTF enthusiast, or preparing for OSCP/CEH, this video will give you hands-on experience with real-world recon and OSINT techniques.  
+  
+📌 Don’t forget to:  
+👍 Like the video  
+📥 Subscribe for more cybersecurity walkthroughs  
+🛎️ Turn on notifications for new hacking tutorials  
+  
+👇 Drop your questions or CTF write-up requests in the comments below!  
+  
 #KaliLinux #SherlockTool #OSINT #CTF #EthicalHacking #Cybersecurity #TryHackMe #HackTheBox #KaliInstall #CyberSecTutorial
 
 ## Chapters
@@ -129,3 +136,9 @@ And what we're going to do is that we're going to copy flag and head over to cyb
 This is TF. It's already programmed vulnerable. So in real life scenarios, you have to every single comment, every single um post, every single thing trace down the digital footprint of the person you're looking for. So thank you for watching. See you on the next one.
 
 [Music]
+
+---
+
+## More in Hands-on Tools
+
+- Next: [Nmap & Wireshark \| Network Scanning & Traffic Analysis](2025-08-09-nmap-wireshark-network-scanning-traffic-analysis.md)

@@ -3,43 +3,50 @@ title: "CRYPTOGRAPHY PART 2"
 date: 2025-05-17
 video_id: tOEB6x1jVic
 url: https://www.youtube.com/watch?v=tOEB6x1jVic
+series: "Cryptography"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # CRYPTOGRAPHY PART 2
+
+**Series:** Cryptography &nbsp; **Published:** 2025-05-17
+
+[![Video thumbnail](https://img.youtube.com/vi/tOEB6x1jVic/hqdefault.jpg)](https://www.youtube.com/watch?v=tOEB6x1jVic)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=tOEB6x1jVic)
 
 ## Description
 
-🔐 Confused about encryption and security terms? In this video, we break down key cybersecurity concepts in simple, beginner-friendly language:
-
-✅ Symmetric Encryption – Learn how the same key is used to lock and unlock data, like a shared secret between friends.
-
-✅ Asymmetric Encryption – Discover how public and private keys work together to protect your data without ever sharing your private key.
-
-✅ Digital Signatures – Understand how these work like a digital fingerprint to prove who sent a message and that it wasn’t tampered with.
-
-✅ Hashing – See how data is transformed into a one-way “digital fingerprint” that can’t be reversed.
-
-✅ Salting & Peppering – Learn how these techniques make password storage much safer by defending against hackers and brute-force attacks.
-
-Whether you're a beginner learning cybersecurity or just want to understand how your data stays secure online — this video is for you!
-
-💡 Perfect for:
-
-Students
-
-Developers
-
-Cybersecurity beginners
-
-Anyone curious about how encryption and passwords work
-
-👍 Don’t forget to like, comment, and subscribe for more cybersecurity videos every week!
-
-🔔 Hit the bell icon so you never miss an upload!
-
+🔐 Confused about encryption and security terms? In this video, we break down key cybersecurity concepts in simple, beginner-friendly language:  
+  
+✅ Symmetric Encryption – Learn how the same key is used to lock and unlock data, like a shared secret between friends.  
+  
+✅ Asymmetric Encryption – Discover how public and private keys work together to protect your data without ever sharing your private key.  
+  
+✅ Digital Signatures – Understand how these work like a digital fingerprint to prove who sent a message and that it wasn’t tampered with.  
+  
+✅ Hashing – See how data is transformed into a one-way “digital fingerprint” that can’t be reversed.  
+  
+✅ Salting & Peppering – Learn how these techniques make password storage much safer by defending against hackers and brute-force attacks.  
+  
+Whether you're a beginner learning cybersecurity or just want to understand how your data stays secure online — this video is for you!  
+  
+💡 Perfect for:  
+  
+Students  
+  
+Developers  
+  
+Cybersecurity beginners  
+  
+Anyone curious about how encryption and passwords work  
+  
+👍 Don’t forget to like, comment, and subscribe for more cybersecurity videos every week!  
+  
+🔔 Hit the bell icon so you never miss an upload!  
+  
 #CyberSecurity #Encryption #Hashing #DigitalSignature #DataProtection #CryptographyBasics #infosecurity
 
 ## Chapters
@@ -122,3 +129,10 @@ Now you try to add salt to that pancake for example. So if I add salt to my panc
 you know it might be 1 ml salt less or something like that or one whatever salt left um um less than mine so because of that it won't come out the same it won't taste the same it might be very close but it won't taste the same now what is pepperin in this context so pepperin is like saying we are using a family recipe or I am using a family a secret family recipe to prepare my pancake my friend is not using the family recipe to prepare the pancake so we even If an attacker have the same quantity of salt that I use, knows the same flaw that I use. Without the family recipe, they would not be able to do it exactly the same. So, if I have all of those and I have the secret family recipe that I'm using and my friend doesn't have the secret family recipe. That means my friend will not be able to do it according to that recipe. I will be able to do it according to the recipe.
 
 So no matter what, even if the attacker have every other information and they cannot really get into wherever it is stored or because it's not stored on the database, they won't be able to still get what your password. I hope this helps. [Music]
+
+---
+
+## More in Cryptography
+
+- Previous: [🔐 Cryptography for Beginners \| Simple Explanation of How It Works](2025-05-10-cryptography-for-beginners-simple-explanation-of-how-it-work.md)
+- Next: [Cryptography part 3: Relationship between Cryptography and Cryptocurrency](2025-05-24-cryptography-part-3-relationship-between-cryptography-and-cr.md)

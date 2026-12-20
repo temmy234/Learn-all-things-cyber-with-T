@@ -3,29 +3,36 @@ title: "🧠 Subnetting & CIDR Notation Explained | Master IP Addressing Like a 
 date: 2025-04-19
 video_id: lGiFXJB4d7E
 url: https://www.youtube.com/watch?v=lGiFXJB4d7E
+series: "Networking"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 🧠 Subnetting & CIDR Notation Explained | Master IP Addressing Like a Pro! 🌐.
+
+**Series:** Networking &nbsp; **Published:** 2025-04-19
+
+[![Video thumbnail](https://img.youtube.com/vi/lGiFXJB4d7E/hqdefault.jpg)](https://www.youtube.com/watch?v=lGiFXJB4d7E)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=lGiFXJB4d7E)
 
 ## Description
 
-Welcome to our deep-dive into one of the most essential topics in networking — Subnetting and CIDR Notation!
-
-In this video, you'll learn:
-
-✅ What subnetting is and why it’s used
-✅ How to divide a network into smaller, more efficient subnets
-✅ What CIDR (Classless Inter-Domain Routing) notation means
-✅ How to calculate subnets, subnet masks, and usable host IPs
-✅ Real-world examples to help everything click!
-
-Whether you're studying for networking exams like CCNA, learning IP addressing basics, or just trying to level up your networking game — this is the perfect video for you.
-
-💡 Don’t forget to LIKE, SUBSCRIBE, and COMMENT below with your questions or suggestions for our next networking topic!
-
+Welcome to our deep-dive into one of the most essential topics in networking — Subnetting and CIDR Notation!  
+  
+In this video, you'll learn:  
+  
+✅ What subnetting is and why it’s used  
+✅ How to divide a network into smaller, more efficient subnets  
+✅ What CIDR (Classless Inter-Domain Routing) notation means  
+✅ How to calculate subnets, subnet masks, and usable host IPs  
+✅ Real-world examples to help everything click!  
+  
+Whether you're studying for networking exams like CCNA, learning IP addressing basics, or just trying to level up your networking game — this is the perfect video for you.  
+  
+💡 Don’t forget to LIKE, SUBSCRIBE, and COMMENT below with your questions or suggestions for our next networking topic!  
+  
 #Subnetting #CIDRNotation #IPaddressing #NetworkingBasics #CCNA #TechTutorial #CIDR #SubnetMask
 
 ## Chapters
@@ -122,3 +129,10 @@ I'm just writing those. So the next one will be 192 168.1 128. This is for the n
 Right? So the next one be 192 168.1 dot 129 to 192 168.1 dot now 62 again added to this it will be 71 right 62 no which is 190 if you write it out you discover you have 62 right so this last one the broadcast IP will be 192 168.1 191 one you remember we have not gotten to 255. So the the next group so let's say this one is um is what is by the way I'm from I grew up in so this is for right so the next one we have 192 168.1 192 this is for the network itself nobody can use it you can't use it for your laptop your laptop can be dynamically assigned this IP or even if you're doing it statically you can't do it you can't have the network IP so The next one will be 192 168.1 193 right 2 192 168 dot.1 let's add 62 to this it will be 55 it will be 55 right 255 so this is 254 if you write it out you discover 62 and then the glorious last one will be 168.1225 can you see so in this we can have four group so Let's assign the last one to be my 12. So as you can see we can separate this IB into first into four groups instead of using all of this you know at at once. What I mean is you know when we have 24 then you'll be needing you know at once to use all your 254 but instead of that you can actually have this flexible sil notation and use it to separate it into you know four different groups that can be used differently and you can also have a view into the security of each subnet you know you can isolate some part of the group and leave the others and all of that so I hope this class is not um too stressful for your brain it's tough I wouldn't lie But the question usually comes easy you know they can ask you they can give you this type of um IP with this /26 and ask you for the usable IP very simple just you know 32 is like the overall octed just minus 26 from this you have six so you have 2 raised to power 6 we give you the total IP minus 2 then that's the usable IP you don't even have to go through all of these those are the trick you know also I think I have another trick that when you want to know the range that you will have per each you know each subnet if they ask you what is the block size of each subnet it's very easy so to calculate the block size it will be 256 minus the value of the last octate in the subnet mask block it's that easy so I hope this um explains all that you need to know about subnetting see you next time thank Thank you.
 
 [Music] Yeah. Heat. Heat. [Music]
+
+---
+
+## More in Networking
+
+- Previous: [📡 IP Addressing \| IPv4 \| Dotted Decimal to Binary Conversion \| IP Classes](2025-04-12-ip-addressing-ipv4-dotted-decimal-to-binary-conversion-ip-cl.md)
+- Next: [Comparison between private and public IP address \| Static & Dynamic IP \| Broadcast & Multicast](2025-04-26-comparison-between-private-and-public-ip-address-static-dyna.md)

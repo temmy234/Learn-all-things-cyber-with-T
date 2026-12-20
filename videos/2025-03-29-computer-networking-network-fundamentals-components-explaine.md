@@ -3,25 +3,32 @@ title: "Computer Networking - Network Fundamentals & Components Explained!"
 date: 2025-03-29
 video_id: JymmirmYYOA
 url: https://www.youtube.com/watch?v=JymmirmYYOA
+series: "Networking"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Computer Networking - Network Fundamentals & Components Explained!
+
+**Series:** Networking &nbsp; **Published:** 2025-03-29
+
+[![Video thumbnail](https://img.youtube.com/vi/JymmirmYYOA/hqdefault.jpg)](https://www.youtube.com/watch?v=JymmirmYYOA)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=JymmirmYYOA)
 
 ## Description
 
-In this video, we dive into the core concepts of networking, covering:
-✅ Network Fundamentals – Understand how networks operate and why they are essential.
-✅ Network Components & Geography – Learn about routers, switches, servers, and different network types (LAN, WAN, MAN, PAN).
-✅ OSI & TCP/IP Models – Explore the 7 layers of the OSI model and how they compare to the TCP/IP model.
-✅ Three-Way Handshake – Discover how TCP establishes a reliable connection using SYN, SYN-ACK, and ACK.
-
-💡 Whether you're a beginner or preparing for networking certifications like CCNA, CompTIA Network+, or CEH, this video will help you build a strong foundation!
-
-🚀 Like, Subscribe & Hit the Bell Icon to stay updated with the latest tech content!
-
+In this video, we dive into the core concepts of networking, covering:  
+✅ Network Fundamentals – Understand how networks operate and why they are essential.  
+✅ Network Components & Geography – Learn about routers, switches, servers, and different network types (LAN, WAN, MAN, PAN).  
+✅ OSI & TCP/IP Models – Explore the 7 layers of the OSI model and how they compare to the TCP/IP model.  
+✅ Three-Way Handshake – Discover how TCP establishes a reliable connection using SYN, SYN-ACK, and ACK.  
+  
+💡 Whether you're a beginner or preparing for networking certifications like CCNA, CompTIA Network+, or CEH, this video will help you build a strong foundation!  
+  
+🚀 Like, Subscribe & Hit the Bell Icon to stay updated with the latest tech content!  
+  
 #Networking #OSIModel #TCPIP #NetworkFundamentals #CCNA #CompTIA #TechExplained
 
 ## Chapters
@@ -118,3 +125,9 @@ So for OSI model when it comes to letter again I'll use the analogy of letter be
 So that's um how I can you know give the analogy when it comes to letter and I hope um you enjoy the this week of um learn all things cyber with T. I'll see you next week and we'll be discussing the topic around port and protocols then IP addressing itself. So we talk a lot about IPv4 addressing. We'll do a little bit of calculation around IPv you know for addressing and a little brief on IPv6 address. And for those in Africa, not sure whether IPv6 is in use yet, but it's something that would eventually come.
 
 So, we'll briefly talk about it. See you next [Music] time. Heat. Heat. [Music]
+
+---
+
+## More in Networking
+
+- Next: [Computer Networking - Network Ports and Protocols](2025-04-05-computer-networking-network-ports-and-protocols.md)

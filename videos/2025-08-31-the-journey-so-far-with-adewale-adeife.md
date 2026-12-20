@@ -3,36 +3,43 @@ title: "🛡️ The Journey So Far | With Adewale Adeife"
 date: 2025-08-31
 video_id: 5s1qZ9FZgQs
 url: https://www.youtube.com/watch?v=5s1qZ9FZgQs
+series: "Journey So Far Interviews"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 🛡️ The Journey So Far | With Adewale Adeife
+
+**Series:** Journey So Far Interviews &nbsp; **Published:** 2025-08-31
+
+[![Video thumbnail](https://img.youtube.com/vi/5s1qZ9FZgQs/hqdefault.jpg)](https://www.youtube.com/watch?v=5s1qZ9FZgQs)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=5s1qZ9FZgQs)
 
 ## Description
 
-Welcome to the Cybersecurity Journey So Far series, a storytelling and learning experience where Adewale Adeife shared insights, lessons, and real-world experiences from the field of cybersecurity.
-
-From the start of his journey to breaking into the industry, from tackling real-world security challenges to continuous upskilling, this series is designed to inspire, educate, and motivate anyone pursuing a career in GRC, or information security.
-
-✅ What You’ll Discover in This Series:
-
-🔹 Personal milestones and challenges in cybersecurity
-🔹 Tips for beginners breaking into the industry
-🔹 Reflections on tools, certifications, and hands-on learning
-🔹 The importance of mentorship, networking, and community
-🔹 Real-life lessons from the evolving AI security landscape
-
-📌 Perfect For:
-
-Students & career changers curious about cybersecurity
-Beginners looking for career guidance
-Professionals seeking inspiration for growth
-Anyone passionate about the human side of cybersecurity
-
-💡 Whether you’re just starting out or already on your path, join Adewale Adeife as he shares a candid look at his cybersecurity journey so far.
-
+Welcome to the Cybersecurity Journey So Far series, a storytelling and learning experience where Adewale Adeife shared insights, lessons, and real-world experiences from the field of cybersecurity.  
+  
+From the start of his journey to breaking into the industry, from tackling real-world security challenges to continuous upskilling, this series is designed to inspire, educate, and motivate anyone pursuing a career in GRC, or information security.  
+  
+✅ What You’ll Discover in This Series:  
+  
+🔹 Personal milestones and challenges in cybersecurity  
+🔹 Tips for beginners breaking into the industry  
+🔹 Reflections on tools, certifications, and hands-on learning  
+🔹 The importance of mentorship, networking, and community  
+🔹 Real-life lessons from the evolving AI security landscape  
+  
+📌 Perfect For:  
+  
+Students & career changers curious about cybersecurity  
+Beginners looking for career guidance  
+Professionals seeking inspiration for growth  
+Anyone passionate about the human side of cybersecurity  
+  
+💡 Whether you’re just starting out or already on your path, join Adewale Adeife as he shares a candid look at his cybersecurity journey so far.  
+  
 #CyberSecurityJourney #CyberSecurity #EthicalHacking #CareerInCyberSecurity #Inspiration #CyberSecurityCommunity
 
 ## Transcript
@@ -114,3 +121,9 @@ from SC and these people are building things but sometimes we I still I'm still 
 There's the JS engineering podcast by um there's um there's the um there's Aron L really good person in J takes time to break down processes there is it like is it LinkedIn &gt;&gt; like just use LinkedIn I have LinkedIn right just use LinkedIn &gt;&gt; for I think it's also important that you break down your learning into bits and don't say you want to learn the entire number of right for instance you can learn the first place I always go to learn after you finish your security because you learn the basics right go standard like go ISO 2701 learn from beginning to end learn how it works learn what the changes will be in the future and after that can PCMS if you want to compose me but then I understand I would say you should not framework I would say you should learn list right the list look at the six um look look at look out for the six things in list um the six criteras the trusting of the respond dict um recover and and all of all of that right learn those things know how to carry out the next assessment right then after that can now learn risk management right but before all of this I think the first also you learn I think for learn how to write a policy &gt;&gt; learn how to write a policy &gt;&gt; learn how to write &gt;&gt; very &gt;&gt; so so after all of those things there many materials on how to write policies what you do just go to YouTube search how to work there so context out there to like learn you and like you also in the future. So I would just make sure that this so much more so much. &gt;&gt; Wow. Thank you very very much. That's that's a whole lot of you know materials and things to learn.
 
 I wait for you to send me the link and I would paste it also in the description for people so that they can use it to learn. and thank you for being our guest on the show. We really appreciate your time. [Music]
+
+---
+
+## More in Journey So Far Interviews
+
+- Previous: [Journey so far Series with Chukwudi Theodore Onije](2025-06-28-journey-so-far-series-with-chukwudi-theodore-onije.md)

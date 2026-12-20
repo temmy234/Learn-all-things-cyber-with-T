@@ -3,37 +3,44 @@ title: "🎯 OWASP Top 10 Explained with TryHackMe Labs🔐"
 date: 2025-07-26
 video_id: dBwk96dT1RI
 url: https://www.youtube.com/watch?v=dBwk96dT1RI
+series: "OWASP Top 10"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 🎯 OWASP Top 10 Explained with TryHackMe Labs🔐
+
+**Series:** OWASP Top 10 &nbsp; **Published:** 2025-07-26
+
+[![Video thumbnail](https://img.youtube.com/vi/dBwk96dT1RI/hqdefault.jpg)](https://www.youtube.com/watch?v=dBwk96dT1RI)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=dBwk96dT1RI)
 
 ## Description
 
-Injection | Insecure Design | Security Misconfiguration
-
-Are you trying to level up your web application security skills? In this video, we break down three major vulnerabilities from the OWASP Top 10 using hands-on TryHackMe labs:
-
-✅ Injections – Learn how SQL and command injection vulnerabilities work, and how attackers exploit them.
-✅ Insecure Design – Understand what poor security design looks like and how to identify design flaws before they become serious issues.
-✅ Security Misconfiguration – See real-world examples of insecure default settings, exposed services, and poor access control—and how to fix them.
-
-🔧 Tools & Topics Covered:
-
-TryHackMe walkthroughs
-Practical exploitation demos
-Remediation tips and best practices
-
-💡 Whether you're a beginner or brushing up for interviews or certifications like OSCP, CEH, or Security+, this video offers real-world insights into how these vulnerabilities are discovered and secured.
-
-📚 TryHackMe Rooms Used:
-OWASP Top 10
-Injection
-Insecure Design
-Security Misconfiguration
-
+Injection | Insecure Design | Security Misconfiguration  
+  
+Are you trying to level up your web application security skills? In this video, we break down three major vulnerabilities from the OWASP Top 10 using hands-on TryHackMe labs:  
+  
+✅ Injections – Learn how SQL and command injection vulnerabilities work, and how attackers exploit them.  
+✅ Insecure Design – Understand what poor security design looks like and how to identify design flaws before they become serious issues.  
+✅ Security Misconfiguration – See real-world examples of insecure default settings, exposed services, and poor access control—and how to fix them.  
+  
+🔧 Tools & Topics Covered:  
+  
+TryHackMe walkthroughs  
+Practical exploitation demos  
+Remediation tips and best practices  
+  
+💡 Whether you're a beginner or brushing up for interviews or certifications like OSCP, CEH, or Security+, this video offers real-world insights into how these vulnerabilities are discovered and secured.  
+  
+📚 TryHackMe Rooms Used:  
+OWASP Top 10  
+Injection  
+Insecure Design  
+Security Misconfiguration  
+  
 👍 Don't forget to like, subscribe, and hit the 🔔 for more cybersecurity content! #OWASP #TryHackMe #WebSecurity #BurpSuite #CyberSecurity #InfoSec #Injection #SecurityMisconfiguration #InsecureDesign #EthicalHacking #bugbounty
 
 ## Chapters
@@ -173,3 +180,10 @@ And voila, you have it. And so we have the source code. So we can go through it 
 As you can see, it's here. So the secret flag is TH triacme. Just a tiny misisconfiguration. So copy and I will paste it here and submit. And so we have it and that is the end of our tax 5.
 
 I'll try my best to go through few other task and then just summarize the rest and wrap up this um session on OAB's top 10. So see you next time. [Music]
+
+---
+
+## More in OWASP Top 10
+
+- Previous: [🔐 OWASP Top 10 2021: Broken Access Control & Cryptographic Failures Explained! 🔐](2025-07-19-owasp-top-10-2021-broken-access-control-cryptographic-failur.md)
+- Next: [🔐 OWASP Top 10: Vulnerable and Outdated Components \| Identification and Authentication Failures](2025-08-02-owasp-top-10-vulnerable-and-outdated-components-identificati.md)

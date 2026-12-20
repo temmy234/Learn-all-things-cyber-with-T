@@ -3,33 +3,40 @@ title: "Phases of Incident Response - Part 2"
 date: 2025-06-07
 video_id: QruRoinkuiY
 url: https://www.youtube.com/watch?v=QruRoinkuiY
+series: "Incident Response"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Phases of Incident Response - Part 2
+
+**Series:** Incident Response &nbsp; **Published:** 2025-06-07
+
+[![Video thumbnail](https://img.youtube.com/vi/QruRoinkuiY/hqdefault.jpg)](https://www.youtube.com/watch?v=QruRoinkuiY)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=QruRoinkuiY)
 
 ## Description
 
-Understanding Identification, Containment, and Eradication in Incident Response 
-
-Are you curious about how cybersecurity teams detect, stop, and eliminate cyber threats? In this video, we break down three critical phases of the Incident Response Lifecycle:
-
-🔍 Identification Phase (Detection and Analysis)
-Discover how security analysts detect potential threats, confirm incidents, and begin building a timeline of what went wrong — from suspicious logins to malware detection.
-
-🛡️ Containment Phase
-Learn how professionals quickly isolate affected systems to stop the spread of the attack — while keeping business operations running where possible.
-
-🧹 Eradication Phase
-Explore how security teams clean up after an incident by removing malware, closing vulnerabilities, and ensuring the attacker can’t come back.
-
-Whether you're a student, IT professional, or just cybersecurity student, this video simplifies these crucial steps using real-world examples and practical insights.
-
-🔐 Stay informed. Stay secure.
-👍 Like, 💬 Comment, and 🔔 Subscribe for more cybersecurity content!
-
+Understanding Identification, Containment, and Eradication in Incident Response   
+  
+Are you curious about how cybersecurity teams detect, stop, and eliminate cyber threats? In this video, we break down three critical phases of the Incident Response Lifecycle:  
+  
+🔍 Identification Phase (Detection and Analysis)  
+Discover how security analysts detect potential threats, confirm incidents, and begin building a timeline of what went wrong — from suspicious logins to malware detection.  
+  
+🛡️ Containment Phase  
+Learn how professionals quickly isolate affected systems to stop the spread of the attack — while keeping business operations running where possible.  
+  
+🧹 Eradication Phase  
+Explore how security teams clean up after an incident by removing malware, closing vulnerabilities, and ensuring the attacker can’t come back.  
+  
+Whether you're a student, IT professional, or just cybersecurity student, this video simplifies these crucial steps using real-world examples and practical insights.  
+  
+🔐 Stay informed. Stay secure.  
+👍 Like, 💬 Comment, and 🔔 Subscribe for more cybersecurity content!  
+  
 #CyberSecurity #IncidentResponse #Identification #Containment #Eradication #CyberAwareness #InfoSec
 
 ## Transcript
@@ -87,3 +94,10 @@ For example, you know, people can just put some kind of password that are relate
 They could also do key revocation. You know they could they could um you know if an attacker have access to credentials they could revoke and reset. Sometimes when they know that an attacker have even um access to your password they could click on you know reset password and then all password will be reset and all of those. So every part of this is in form of in um components of eradication and even when eradication is done there's also something called the threat you know oning post eradication. So when you eradicate you also want to check to be sure that everything is fine to do some proactive action to make sure that everything is fine and then we can move to the stage of returning the system back to normal that it was before the attack which is the stage of recovery and we'll be going into that for next week.
 
 So see you next time. [Music]
+
+---
+
+## More in Incident Response
+
+- Previous: [Phases of Incident Response - Part 1](2025-05-31-phases-of-incident-response-part-1.md)
+- Next: [Phases of Incident Response - Part 3](2025-06-14-phases-of-incident-response-part-3.md)

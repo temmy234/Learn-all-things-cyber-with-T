@@ -3,33 +3,40 @@ title: "Journey so far Series with Chukwudi Theodore Onije"
 date: 2025-06-28
 video_id: 1dbX0evfaB0
 url: https://www.youtube.com/watch?v=1dbX0evfaB0
+series: "Journey So Far Interviews"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Journey so far Series with Chukwudi Theodore Onije
+
+**Series:** Journey So Far Interviews &nbsp; **Published:** 2025-06-28
+
+[![Video thumbnail](https://img.youtube.com/vi/1dbX0evfaB0/hqdefault.jpg)](https://www.youtube.com/watch?v=1dbX0evfaB0)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=1dbX0evfaB0)
 
 ## Description
 
-Chukwudi Theodore Onije is a seasoned Network Security Engineer currently serving as a Solution Engineer at Cisco, with a strong focus on enterprise networking, security, and digital transformation—particularly across Africa. He is deeply involved in Cisco’s Country Digital Acceleration program, helping build secure and sustainable infrastructure for businesses .
-
-🔍 Professional Background & Expertise
-More than 7+ years of experience in network security, data centers, and automation, with hands-on work across West Africa.
-
-He is skilled with multi-vendor environments: Palo Alto, Cisco, Fortinet, Juniper. He is also an active Cisco champion and holds multiple certifications, including:
-- Cisco Certified DevNet Associate and AI for Networking 
-- CCNP, PCNSE, NSE4, Meraki, DevNet credentials 
-
-
-🎙️ Speaking & Community Engagement
-Recently featured as a panelist at AfricaCyberFest 2025, speaking on AI’s influence on Cybersecurity and Business.
-
-He also presented at events like IT Horizons and Cisco collaborative roundtable, sharing insights on AI-driven enterprise security and hybrid workforce solutions.
-
-
-In summary, CTO (as called by many) blends deep technical skills from network engineering, security, AI/tool integration to program delivery and thought leadership, making him a valuable asset for organizations embracing secure, advanced networking solutions.
-
+Chukwudi Theodore Onije is a seasoned Network Security Engineer currently serving as a Solution Engineer at Cisco, with a strong focus on enterprise networking, security, and digital transformation—particularly across Africa. He is deeply involved in Cisco’s Country Digital Acceleration program, helping build secure and sustainable infrastructure for businesses .  
+  
+🔍 Professional Background & Expertise  
+More than 7+ years of experience in network security, data centers, and automation, with hands-on work across West Africa.  
+  
+He is skilled with multi-vendor environments: Palo Alto, Cisco, Fortinet, Juniper. He is also an active Cisco champion and holds multiple certifications, including:  
+- Cisco Certified DevNet Associate and AI for Networking   
+- CCNP, PCNSE, NSE4, Meraki, DevNet credentials   
+  
+  
+🎙️ Speaking & Community Engagement  
+Recently featured as a panelist at AfricaCyberFest 2025, speaking on AI’s influence on Cybersecurity and Business.  
+  
+He also presented at events like IT Horizons and Cisco collaborative roundtable, sharing insights on AI-driven enterprise security and hybrid workforce solutions.  
+  
+  
+In summary, CTO (as called by many) blends deep technical skills from network engineering, security, AI/tool integration to program delivery and thought leadership, making him a valuable asset for organizations embracing secure, advanced networking solutions.  
+  
 #cybersecurity #education #podcast #interview #cyber #2025 #technology #networking
 
 ## Transcript
@@ -153,3 +160,10 @@ Okay. So I mean somebody in the past has said something like certification is a 
 You don't know it. You don't know it. So there has to be a balance. Yeah. It is a proof generally it is a proof but you now have to solidify that proof with you know whatever whatever knowledge that comes with it.
 
 Okay. Thank you so much for this interview. It's very Thank you very much. I mean I just want to keep hearing that story because um it's it's it goes beyond just oh we know Cisco Nerd is doing a lot for Cisco right now but we didn't know how you started and I think this story would inspire somebody who is just picking up you know introduction to cyber security they want to see who have done it before and thank you we really appreciate your time and I'm sure thank you very much a lot of [Music]
+
+---
+
+## More in Journey So Far Interviews
+
+- Previous: [Journey so far series with Temitope Sobulo (The facilitator)](2025-06-21-journey-so-far-series-with-temitope-sobulo-the-facilitator.md)
+- Next: [🛡️ The Journey So Far \| With Adewale Adeife](2025-08-31-the-journey-so-far-with-adewale-adeife.md)

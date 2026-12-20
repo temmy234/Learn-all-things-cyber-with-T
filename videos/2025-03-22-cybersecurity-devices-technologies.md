@@ -3,26 +3,33 @@ title: "Cybersecurity Devices & Technologies"
 date: 2025-03-22
 video_id: 95w3MxcwKbU
 url: https://www.youtube.com/watch?v=95w3MxcwKbU
+series: "Cybersecurity Fundamentals"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Cybersecurity Devices & Technologies
+
+**Series:** Cybersecurity Fundamentals &nbsp; **Published:** 2025-03-22
+
+[![Video thumbnail](https://img.youtube.com/vi/95w3MxcwKbU/hqdefault.jpg)](https://www.youtube.com/watch?v=95w3MxcwKbU)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=95w3MxcwKbU)
 
 ## Description
 
-🔒 Cybersecurity Devices & Technologies Explained | Protect Your Digital World! 🔍
-
-In this video, we explore essential cybersecurity devices and technologies that help protect networks, data, and systems from cyber threats. From firewalls and IDS/IPS to SIEM, EDR, and SOAR, we break down how these tools work and why they are crucial for cybersecurity.
-
-🔹 What You'll Learn:
-✅ Types of cybersecurity devices (firewalls, routers, VPNs, IDS/IPS)
-✅ Advanced security technologies (EDR, SIEM, SOAR, SWG)
-✅ How these tools detect and prevent cyberattacks
-
-🔥 Don't forget to LIKE 👍, SUBSCRIBE 🔔, and SHARE! Stay safe online!
-
+🔒 Cybersecurity Devices & Technologies Explained | Protect Your Digital World! 🔍  
+  
+In this video, we explore essential cybersecurity devices and technologies that help protect networks, data, and systems from cyber threats. From firewalls and IDS/IPS to SIEM, EDR, and SOAR, we break down how these tools work and why they are crucial for cybersecurity.  
+  
+🔹 What You'll Learn:  
+✅ Types of cybersecurity devices (firewalls, routers, VPNs, IDS/IPS)  
+✅ Advanced security technologies (EDR, SIEM, SOAR, SWG)  
+✅ How these tools detect and prevent cyberattacks  
+  
+🔥 Don't forget to LIKE 👍, SUBSCRIBE 🔔, and SHARE! Stay safe online!  
+  
 #Cybersecurity #TechExplained #Firewalls #EDR #SIEM #HackingPrevention #onlinesecurity
 
 ## Chapters
@@ -103,3 +110,10 @@ So antimalware and antivirus I'm sure we all are aware of what antivirus is. It 
 For next lesson, we'll be looking into computer networking basics. So, I won't overwhelm you with all of the IPS and the rest, but we would need to understand the basics. And the week after that, I would start to open your eyes towards different careers, different entry- level careers that we have in cyber security. After these two topic, I'll be bringing in who could do like an Anson um you know like an maybe somebody who is an ethical hacker or who is a sock analyst who can show you you know what he it feels like maybe a day in the life of a sock analyst or a day in the life of an ethical hacker just for you to have an idea what um the job entails. So I'll see you next week.
 
 Thank you. [Music] Heat. Heat. [Music]
+
+---
+
+## More in Cybersecurity Fundamentals
+
+- Previous: [Cybersecurity Basics: Vulnerabilities, Threats, Risks & Cyber Attacks](2025-03-15-cybersecurity-basics-vulnerabilities-threats-risks-cyber-att.md)
+- Next: [What is Cyber Kill Chain?](2025-05-03-what-is-cyber-kill-chain.md)

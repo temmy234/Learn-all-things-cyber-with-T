@@ -3,38 +3,45 @@ title: "Journey so far series with Temitope Sobulo (The facilitator)"
 date: 2025-06-21
 video_id: X_QMrW2s4sA
 url: https://www.youtube.com/watch?v=X_QMrW2s4sA
+series: "Journey So Far Interviews"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Journey so far series with Temitope Sobulo (The facilitator)
+
+**Series:** Journey So Far Interviews &nbsp; **Published:** 2025-06-21
+
+[![Video thumbnail](https://img.youtube.com/vi/X_QMrW2s4sA/hqdefault.jpg)](https://www.youtube.com/watch?v=X_QMrW2s4sA)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=X_QMrW2s4sA)
 
 ## Description
 
-Nationality & Education
-- Originally from Nigeria (Ogun State), and a Christian by faith.
-- Earned a First-Class degree in Geology from the University of Ibadan.
-
-Career Transition
-Though had first degree in geology and second in Mining and Geology, she transitioned into Cybersecurity. Built skills in security policy development, and awareness training.
-
-Professional Journey in Poland
-Moved to Poland in 2016 on a scholarship (NAWA Scholarship). First worked in non-tech roles, including office cleaning (2017), then customer support in a SaaS company, procurement at a Swiss bank, and finally landed in Cybersecurity in February 2022.
-
-Role in current company
-Currently working in Security GRC (Governance, Risk & Compliance) for a Danish company.
-
-Skills & Expertise
-Strong focus on information security governance and organizing awareness campaigns.
-
-Family
-She has a smart 5years old boy
-
-Summary
-Temitope Sobulo is a Nigerian-born cybersecurity professional who successfully pivoted from geology to cybersecurity. Living in Poland since 2016, she now works in a Danish Food Company, where she specializes in Governance and leads security-related training initiatives.
-She also shares insights from her relocation, career, and integration experiences to support Nigerian communities in Europe.
-
+Nationality & Education  
+- Originally from Nigeria (Ogun State), and a Christian by faith.  
+- Earned a First-Class degree in Geology from the University of Ibadan.  
+  
+Career Transition  
+Though had first degree in geology and second in Mining and Geology, she transitioned into Cybersecurity. Built skills in security policy development, and awareness training.  
+  
+Professional Journey in Poland  
+Moved to Poland in 2016 on a scholarship (NAWA Scholarship). First worked in non-tech roles, including office cleaning (2017), then customer support in a SaaS company, procurement at a Swiss bank, and finally landed in Cybersecurity in February 2022.  
+  
+Role in current company  
+Currently working in Security GRC (Governance, Risk & Compliance) for a Danish company.  
+  
+Skills & Expertise  
+Strong focus on information security governance and organizing awareness campaigns.  
+  
+Family  
+She has a smart 5years old boy  
+  
+Summary  
+Temitope Sobulo is a Nigerian-born cybersecurity professional who successfully pivoted from geology to cybersecurity. Living in Poland since 2016, she now works in a Danish Food Company, where she specializes in Governance and leads security-related training initiatives.  
+She also shares insights from her relocation, career, and integration experiences to support Nigerian communities in Europe.  
+  
 #cybersecurity #education #podcast #interview #cyber #2025 #technology #networking
 
 ## Transcript
@@ -132,3 +139,9 @@ And you know, people are always thinking, "Oh, because those people are up there
 Um I remember this past week that you know Dr. shared on a timeline now that at some point she has done an exam that she failed before. So the same way you feel these people have felt it before um the same journey you're going through maybe on a smaller scale they are going through it on a bigger scale. So, you're not alone. And that's why I'm putting this, you know, out there.
 
 And I hope I get more professionals to sign up and do this journey so far series with me. So, see you next time.
+
+---
+
+## More in Journey So Far Interviews
+
+- Next: [Journey so far Series with Chukwudi Theodore Onije](2025-06-28-journey-so-far-series-with-chukwudi-theodore-onije.md)

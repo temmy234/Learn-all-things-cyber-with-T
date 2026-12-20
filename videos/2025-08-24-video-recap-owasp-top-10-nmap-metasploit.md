@@ -3,29 +3,36 @@ title: "🔐Video Recap: OWASP Top 10, Nmap & Metasploit 🚀"
 date: 2025-08-24
 video_id: TrZeT4Tr8qw
 url: https://www.youtube.com/watch?v=TrZeT4Tr8qw
+series: "OWASP Top 10"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 🔐Video Recap: OWASP Top 10, Nmap & Metasploit 🚀
+
+**Series:** OWASP Top 10 &nbsp; **Published:** 2025-08-24
+
+[![Video thumbnail](https://img.youtube.com/vi/TrZeT4Tr8qw/hqdefault.jpg)](https://www.youtube.com/watch?v=TrZeT4Tr8qw)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=TrZeT4Tr8qw)
 
 ## Description
 
-In this video, we break down three essential pillars of cybersecurity:
-✅ OWASP Top 10 – the most critical web application security risks every developer and security professional should know.
-✅ Nmap – the powerful network scanning tool used for discovering hosts, services, and potential vulnerabilities.
-✅ Metasploit – the go-to penetration testing framework for exploiting, testing, and validating security defenses.
-
-Whether you’re preparing for certifications, sharpening your ethical hacking skills, or just staying up to date with security best practices, this recap will give you the insights you need to understand how these tools and frameworks work together to protect (or test) systems.
-
-👨‍💻 Perfect for:
-Security enthusiasts
-Developers & IT professionals
-Students preparing for cybersecurity interviews & exams
-
-📌 Don’t forget to like, share, and subscribe for more cybersecurity deep-dives and practical tutorials!
-
+In this video, we break down three essential pillars of cybersecurity:  
+✅ OWASP Top 10 – the most critical web application security risks every developer and security professional should know.  
+✅ Nmap – the powerful network scanning tool used for discovering hosts, services, and potential vulnerabilities.  
+✅ Metasploit – the go-to penetration testing framework for exploiting, testing, and validating security defenses.  
+  
+Whether you’re preparing for certifications, sharpening your ethical hacking skills, or just staying up to date with security best practices, this recap will give you the insights you need to understand how these tools and frameworks work together to protect (or test) systems.  
+  
+👨‍💻 Perfect for:  
+Security enthusiasts  
+Developers & IT professionals  
+Students preparing for cybersecurity interviews & exams  
+  
+📌 Don’t forget to like, share, and subscribe for more cybersecurity deep-dives and practical tutorials!  
+  
 #CyberSecurity #OWASP #Nmap #Metasploit #EthicalHacking #InfoSec
 
 ## Transcript
@@ -113,3 +120,9 @@ So the next step we are going to take is that we are going to enter exploit righ
 So drag the shell to our Windows machine and position it where we can see. So we open Kali and know cancel this. Then we are going to head back to our Windows machine to actually start um the process right. So once we click on um the shell right it's going to execute on our window on our attackers machine which is our Kali right and it will create a session a metapita session right so we wait for it to load So a metaptor session has been created in from our victim's machine to Kali, right? So I'm quite stuck here and I'll be using um dash help to get um commands that are in Windows, right?
 
 um and run my process cuz I'm not really familiar with Windows that much. So we run shell and we've created a session right and if you run who who am I you will see that you're currently I'm currently in my system right which is Dell right so I'm currently in my system which is Dell and you can run several processes right like system info right you can run the system info to see what um system information is and you can also use um various command like ps to see um various processes that are running on the system. So, thank you for watching this video and we'll see you on the next
+
+---
+
+## More in OWASP Top 10
+
+- Previous: [🔐 OWASP Top 10: Vulnerable and Outdated Components \| Identification and Authentication Failures](2025-08-02-owasp-top-10-vulnerable-and-outdated-components-identificati.md)

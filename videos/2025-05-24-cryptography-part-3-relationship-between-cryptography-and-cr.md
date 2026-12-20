@@ -3,31 +3,38 @@ title: "Cryptography part 3: Relationship between Cryptography and Cryptocurrenc
 date: 2025-05-24
 video_id: rHClm5p5BiA
 url: https://www.youtube.com/watch?v=rHClm5p5BiA
+series: "Cryptography"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Cryptography part 3: Relationship between Cryptography and Cryptocurrency
+
+**Series:** Cryptography &nbsp; **Published:** 2025-05-24
+
+[![Video thumbnail](https://img.youtube.com/vi/rHClm5p5BiA/hqdefault.jpg)](https://www.youtube.com/watch?v=rHClm5p5BiA)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=rHClm5p5BiA)
 
 ## Description
 
-🧠 Ever wondered how cryptocurrencies like Bitcoin and Ethereum stay secure without a central authority? The answer lies in one powerful word: Cryptography.
-
-In this video, we break down the relationship between cryptography and cryptocurrency, and dive into the fascinating world of Elliptic Curve Cryptography (ECC) — the math that makes your Bitcoin wallet possible.
-
-🔐 What you’ll learn:
-✅ How cryptography powers blockchain security
-✅ The difference between encryption and digital signatures in crypto
-✅ What Elliptic Curve Cryptography (ECC) is and why Bitcoin uses it
-✅ How private and public keys are generated and used
-✅ Why ECC is faster and more secure than older methods like RSA
-✅ Real-world examples of ECC in Bitcoin wallets and transactions
-
-📈 Whether you're new to cryptocurrency or want to understand the tech behind it, this video will help you connect the dots in simple, beginner-friendly terms.
-
-🔔 Like, share, and subscribe for more blockchain and cybersecurity insights every week!
-
+🧠 Ever wondered how cryptocurrencies like Bitcoin and Ethereum stay secure without a central authority? The answer lies in one powerful word: Cryptography.  
+  
+In this video, we break down the relationship between cryptography and cryptocurrency, and dive into the fascinating world of Elliptic Curve Cryptography (ECC) — the math that makes your Bitcoin wallet possible.  
+  
+🔐 What you’ll learn:  
+✅ How cryptography powers blockchain security  
+✅ The difference between encryption and digital signatures in crypto  
+✅ What Elliptic Curve Cryptography (ECC) is and why Bitcoin uses it  
+✅ How private and public keys are generated and used  
+✅ Why ECC is faster and more secure than older methods like RSA  
+✅ Real-world examples of ECC in Bitcoin wallets and transactions  
+  
+📈 Whether you're new to cryptocurrency or want to understand the tech behind it, this video will help you connect the dots in simple, beginner-friendly terms.  
+  
+🔔 Like, share, and subscribe for more blockchain and cybersecurity insights every week!  
+  
 #Cryptography #Cryptocurrency #Bitcoin #ECC #BlockchainSecurity #PublicKeyCryptography #DigitalSignature #CryptoExplained
 
 ## Chapters
@@ -95,3 +102,9 @@ Okay. Again traditional wallets will be using the private key. So you know the o
 So but in this case where it is keyless is the newest technology that you know um all of these wallet um you know whatever companies are using now they don't actually need a key. So an example I will give is for people who use Binance. So Binance wallet right now is using something called keyless. So the keyless means that they can use something like your biometric to get you into your account. So no one else would have the same biometric like you.
 
 They can use something like you know secure hardware models in order to secure your fund and make sure you are the one you know using the fund instead of using key because they also believe that if an attacker lay hand on your key they will be able to move your fund. So I think I've been able to do justice to the topic. If there's any more topic that I did not cover in cryptography please put it in the comment section below and I'll walk through it. Thank you and see you next time. [Music]
+
+---
+
+## More in Cryptography
+
+- Previous: [CRYPTOGRAPHY PART 2](2025-05-17-cryptography-part-2.md)

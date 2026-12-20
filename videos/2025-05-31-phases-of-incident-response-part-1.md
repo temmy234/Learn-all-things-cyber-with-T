@@ -3,54 +3,61 @@ title: "Phases of Incident Response - Part 1"
 date: 2025-05-31
 video_id: a3GLd3erF5g
 url: https://www.youtube.com/watch?v=a3GLd3erF5g
+series: "Incident Response"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Phases of Incident Response - Part 1
+
+**Series:** Incident Response &nbsp; **Published:** 2025-05-31
+
+[![Video thumbnail](https://img.youtube.com/vi/a3GLd3erF5g/hqdefault.jpg)](https://www.youtube.com/watch?v=a3GLd3erF5g)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=a3GLd3erF5g)
 
 ## Description
 
-🚨 What do organizations do when a cyberattack hits? It all comes down to one thing: a solid Incident Response Plan.
-
-In this video, we walk you through the 6 essential phases of Incident Response and put a special spotlight on the Preparation stage — the most critical phase that determines how well you'll handle a real-world cyber threat.
-
-🔐 What You’ll Learn:
-✅ Why incident response is a must-have in every cybersecurity strategy
-✅ The 6 phases: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned
-✅ Deep dive into the Preparation phase — what tools, policies, and training you need before a breach happens
-
------------------------------------------------------------------------------------------------------------------------
-
-📌 Phases Covered:
-
-Preparation – Building your cyber defenses, playbooks, and response team (💡 Most important phase!)
-
-Identification – Detecting and confirming a security incident
-
-Containment – Stopping the spread and minimizing damage
-
-Eradication – Removing the threat from systems
-
-Recovery – Restoring operations and verifying system integrity
-
-Lessons Learned – Analyzing the incident and improving your defenses
-
-------------------------------------------------------------------------------------------------------------------------
-
-🎯 Ideal for:
-
-SOC analysts & IT professionals
-
-Cybersecurity students
-
-Anyone building or improving a cyber defense strategy
-
--------------------------------------------------------------------------------------------------------------------------
-
-✅ Like, comment, and subscribe for more cybersecurity training and threat response tips!
-
+🚨 What do organizations do when a cyberattack hits? It all comes down to one thing: a solid Incident Response Plan.  
+  
+In this video, we walk you through the 6 essential phases of Incident Response and put a special spotlight on the Preparation stage — the most critical phase that determines how well you'll handle a real-world cyber threat.  
+  
+🔐 What You’ll Learn:  
+✅ Why incident response is a must-have in every cybersecurity strategy  
+✅ The 6 phases: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned  
+✅ Deep dive into the Preparation phase — what tools, policies, and training you need before a breach happens  
+  
+-----------------------------------------------------------------------------------------------------------------------  
+  
+📌 Phases Covered:  
+  
+Preparation – Building your cyber defenses, playbooks, and response team (💡 Most important phase!)  
+  
+Identification – Detecting and confirming a security incident  
+  
+Containment – Stopping the spread and minimizing damage  
+  
+Eradication – Removing the threat from systems  
+  
+Recovery – Restoring operations and verifying system integrity  
+  
+Lessons Learned – Analyzing the incident and improving your defenses  
+  
+------------------------------------------------------------------------------------------------------------------------  
+  
+🎯 Ideal for:  
+  
+SOC analysts & IT professionals  
+  
+Cybersecurity students  
+  
+Anyone building or improving a cyber defense strategy  
+  
+-------------------------------------------------------------------------------------------------------------------------  
+  
+✅ Like, comment, and subscribe for more cybersecurity training and threat response tips!  
+  
 #IncidentResponse #CyberSecurity #IRPreparation #BlueTeam #Infosec #PreparationPhase #CyberAttackResponse #SOC
 
 ## Transcript
@@ -126,3 +133,9 @@ So if an incident happen and you know somebody exfiltrates your own company data
 You know employees data, customer data, vendor data, if there's a bridge, what are the notification steps? How do we notify the regulators? How do we tell them? For some law, for something like GDPR, you need to notify the regulators within 72 hours. And for the new one that we have, this NIS 2, you actually need to notify them within 24 hours of detection of security incident.
 
 All of these goes into the preparation part of security incident. So basically the preparation is a lot and that's why I took my time to explain each of them so that you can know what entails. Sometimes the question might come that they'll mention something and say okay at what stage of incident response do do we have you know the tabletop exercises you know that it's the preparation stage or at what stage of you know the incident response do we set up things like symptoms tools like antivirus like EDR tools it's also the preparation state before the incident occur I hope this has been helpful thank you see you next [Music]
+
+---
+
+## More in Incident Response
+
+- Next: [Phases of Incident Response - Part 2](2025-06-07-phases-of-incident-response-part-2.md)

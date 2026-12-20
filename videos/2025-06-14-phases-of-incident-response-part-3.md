@@ -3,33 +3,40 @@ title: "Phases of Incident Response - Part 3"
 date: 2025-06-14
 video_id: fdf1f5-pRuI
 url: https://www.youtube.com/watch?v=fdf1f5-pRuI
+series: "Incident Response"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # Phases of Incident Response - Part 3
+
+**Series:** Incident Response &nbsp; **Published:** 2025-06-14
+
+[![Video thumbnail](https://img.youtube.com/vi/fdf1f5-pRuI/hqdefault.jpg)](https://www.youtube.com/watch?v=fdf1f5-pRuI)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=fdf1f5-pRuI)
 
 ## Description
 
-Welcome back to our Incident Response series! In this episode, we dive deep into the Recovery and Lessons Learned phases—two of the most crucial yet often overlooked stages in effective cybersecurity incident handling.
-
-💡 What You’ll Learn:
-
-Key goals of the Recovery phase: restoring systems, verifying integrity, and preventing reinfection.
-
-Best practices for safely bringing systems back online after an attack.
-
-The importance of post-incident reviews and root cause analysis.
-
-How to document findings and improve future response plans.
-
-Building a feedback loop to enhance your organization's cybersecurity posture.
-
-📘 Whether you’re a cybersecurity professional, IT team member, or just passionate about security, this video will help you understand how to bounce back stronger after a breach and turn incidents into learning opportunities.
-
-🔔 Don’t forget to like, subscribe, and hit the notification bell for more cybersecurity insights and training content.
-
+Welcome back to our Incident Response series! In this episode, we dive deep into the Recovery and Lessons Learned phases—two of the most crucial yet often overlooked stages in effective cybersecurity incident handling.  
+  
+💡 What You’ll Learn:  
+  
+Key goals of the Recovery phase: restoring systems, verifying integrity, and preventing reinfection.  
+  
+Best practices for safely bringing systems back online after an attack.  
+  
+The importance of post-incident reviews and root cause analysis.  
+  
+How to document findings and improve future response plans.  
+  
+Building a feedback loop to enhance your organization's cybersecurity posture.  
+  
+📘 Whether you’re a cybersecurity professional, IT team member, or just passionate about security, this video will help you understand how to bounce back stronger after a breach and turn incidents into learning opportunities.  
+  
+🔔 Don’t forget to like, subscribe, and hit the notification bell for more cybersecurity insights and training content.  
+  
 #IncidentResponse #CyberSecurity #Recovery #LessonsLearned #IRPhases #PostBreach #SecurityAwareness #ITSecurity #RootCauseAnalysis
 
 ## Transcript
@@ -107,3 +114,9 @@ Yes, that's the answer. The CEO or the the CISO? No. So C is the correct answer 
 They are the ones that will dish out the roles and responses to other team and they will be the one to stay on top of it. And within this team we have somebody called the incident commander. So but I will not dive into it. So I hope this um explains all you need regarding this topic. Stay tuned for more educative you know video on cyber security.
 
 [Music]
+
+---
+
+## More in Incident Response
+
+- Previous: [Phases of Incident Response - Part 2](2025-06-07-phases-of-incident-response-part-2.md)

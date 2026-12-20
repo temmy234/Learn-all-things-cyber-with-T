@@ -3,31 +3,38 @@ title: "📡 IP Addressing | IPv4 | Dotted Decimal to Binary Conversion | IP Cla
 date: 2025-04-12
 video_id: 3_IV8pehhiw
 url: https://www.youtube.com/watch?v=3_IV8pehhiw
+series: "Networking"
 tags: []
 ---
 
+[Back to all videos](../)
+
 # 📡 IP Addressing | IPv4 | Dotted Decimal to Binary Conversion | IP Classes
+
+**Series:** Networking &nbsp; **Published:** 2025-04-12
+
+[![Video thumbnail](https://img.youtube.com/vi/3_IV8pehhiw/hqdefault.jpg)](https://www.youtube.com/watch?v=3_IV8pehhiw)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=3_IV8pehhiw)
 
 ## Description
 
-Welcome to our networking session where we break down the basics of IP Addressing in the simplest way possible!
-
-In this video, you'll learn:
-
-✅ What is an IP Address and why it matters
-✅ The structure of IPv4 addresses
-✅ How to convert a dotted decimal IP address to binary step-by-step
-✅ Explanation of IPv4 Class Types (Class A, B, C, D, E)
-
-Whether you're a beginner in computer networking, a student preparing for exams, or just brushing up your skills — this video will give you a clear and concise understanding of IPv4 addressing.
-
-🔔 Don't forget to LIKE 👍, SUBSCRIBE 🔔, and COMMENT 💬 if this video helped you!
-
-#IPAddressing #IPv4 #NetworkingBasics #BinaryConversion #ComputerNetworking #ClassA #ClassB #ClassC #Subnetting #techtutorials 
-
-Follow us on X: https://x.com/latcwitht
+Welcome to our networking session where we break down the basics of IP Addressing in the simplest way possible!  
+  
+In this video, you'll learn:  
+  
+✅ What is an IP Address and why it matters  
+✅ The structure of IPv4 addresses  
+✅ How to convert a dotted decimal IP address to binary step-by-step  
+✅ Explanation of IPv4 Class Types (Class A, B, C, D, E)  
+  
+Whether you're a beginner in computer networking, a student preparing for exams, or just brushing up your skills — this video will give you a clear and concise understanding of IPv4 addressing.  
+  
+🔔 Don't forget to LIKE 👍, SUBSCRIBE 🔔, and COMMENT 💬 if this video helped you!  
+  
+#IPAddressing #IPv4 #NetworkingBasics #BinaryConversion #ComputerNetworking #ClassA #ClassB #ClassC #Subnetting #techtutorials   
+  
+Follow us on X: https://x.com/latcwitht  
 Follow us on Tiktok: https://www.tiktok.com/@latcwitht
 
 ## Chapters
@@ -104,3 +111,10 @@ And then the same thing goes for class C which is commonly used because most tim
 So to butress the point I was trying to make about binary notation of IP and you know the subnet mask because we will still eventually dive into subnetting. So as you can see you can see that you know the IP converted to binary the subnet mask exists as you can see from the image it is a class C kind of um IPv4. So because of that started because it started from 192 and you can see that the subnet the default subnet mask for class C is 255 255 255 0. It's just to buttress the point and every part that belongs to the ones when it comes to the subnet mask is where the host the network can exist and then the part that contains the zeros is where the host can exist. I hope to see you next week as we continue in IP addressing.
 
 [Music]
+
+---
+
+## More in Networking
+
+- Previous: [Computer Networking - Network Ports and Protocols](2025-04-05-computer-networking-network-ports-and-protocols.md)
+- Next: [🧠 Subnetting & CIDR Notation Explained \| Master IP Addressing Like a Pro! 🌐.](2025-04-19-subnetting-cidr-notation-explained-master-ip-addressing-like.md)
