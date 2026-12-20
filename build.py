@@ -88,7 +88,8 @@ index.sort(reverse=True)
 with open("README.md", "w", encoding="utf-8") as f:
     f.write("# My YouTube Channel Archive\n\n")
     f.write(f"{len(index)} videos, with descriptions and transcripts.\n\n")
-    for date, title, fname in index:
-        f.write(f"- {date}: [{title}]({fname})\n")
+        for date, title, fname in index:
+        safe_title = title.replace("|", "\\|")
+        f.write(f"- {date}: [{safe_title}]({fname})\n")
 
 print(f"Done: {len(index)} videos converted.")
