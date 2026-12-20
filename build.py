@@ -98,10 +98,14 @@ for v in videos:
 for name in groups:
     groups[name].sort(key=lambda v: v["date"])
 
-# ---- Pass 2: write video pages ----
-os.makedirs("videos", exist_ok=True)
+# ---- Pass 2: write video pages into one folder per series ----
 for name, items in groups.items():
+    folder = slugify(name)
+    os.makedirs(f"videos/{folder}", exist_ok=True)
+
     for i, v in enumerate(items):
+        v["folder"] = folder
+
         chapters = ""
         for c in v["chapters"]:
             t = int(c["start_time"])
@@ -121,7 +125,7 @@ series: "{name}"
 tags: [{tags}]
 ---
 
-[Back to all videos](../)
+[Home](../../) | [All {name} videos](./)
 
 # {v['title']}
 
@@ -140,7 +144,6 @@ tags: [{tags}]
             md += f"## Chapters\n\n{chapters}\n"
         md += f"## Transcript\n\n{v['transcript']}\n\n---\n\n"
 
-        # Previous / Next inside the same series
         nav = ""
         if i > 0:
             p = items[i - 1]
@@ -151,8 +154,17 @@ tags: [{tags}]
         if nav:
             md += f"## More in {name}\n\n{nav}"
 
-        with open(f"videos/{v['file']}", "w", encoding="utf-8") as f:
+        with open(f"videos/{folder}/{v['file']}", "w", encoding="utf-8") as f:
             f.write(md)
+
+    # Index page for this series (shown when you open the folder on GitHub)
+    with open(f"videos/{folder}/README.md", "w", encoding="utf-8") as f:
+        f.write(f"# {name}\n\n[Back to home](../../)\n\n")
+        f.write(f"{len(items)} videos in this series.\n\n")
+        f.write("| Date | Video | Watch |\n| --- | --- | --- |\n")
+        for v in items:
+            f.write(f"| {v['date']} | [{esc(v['title'])}]({v['file']}) "
+                    f"| [YouTube]({v['url']}) |\n")
 
 # ---- Home page (README.md) ----
 ordered = [n for n in ORDER if n in groups] + [n for n in groups if n not in ORDER]
@@ -169,11 +181,13 @@ with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n")
 
     for name in ordered:
+        folder = slugify(name)
         f.write(f"## {name}\n\n")
+        f.write(f"[Open the {name} folder](videos/{folder}/)\n\n")
         f.write("| Date | Video | Watch |\n")
         f.write("| --- | --- | --- |\n")
         for v in groups[name]:
-            f.write(f"| {v['date']} | [{esc(v['title'])}](videos/{v['file']}) "
+            f.write(f"| {v['date']} | [{esc(v['title'])}](videos/{folder}/{v['file']}) "
                     f"| [YouTube]({v['url']}) |\n")
         f.write("\n")
 
