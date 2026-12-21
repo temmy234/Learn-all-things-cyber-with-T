@@ -71,10 +71,10 @@ for info_path in sorted(glob.glob("raw/*.info.json")):
 
     vtt = glob.glob(f"raw/{vid}.*.vtt")
     txt = f"raw/{vid}.txt"
-    if vtt:
-        transcript = clean_vtt(vtt[0])
-    elif os.path.exists(txt):
+    if os.path.exists(txt):
         transcript = open(txt, encoding="utf-8").read()
+    elif vtt:
+        transcript = clean_vtt(vtt[0])
     else:
         transcript = "_No transcript available._"
 
